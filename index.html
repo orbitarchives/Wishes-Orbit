@@ -22,6 +22,16 @@ button{width:100%;margin-top:12px;padding:12px;border-radius:999px;border:1px so
 button:active{transform:scale(.98)}
 .premium{margin-top:54px;border:1px dashed rgba(217,164,65,.45);border-radius:20px;padding:38px 20px;text-align:center;background:rgba(255,255,255,.025)}
 .premium .lock{font-size:34px}.premium h2{margin:10px 0 6px}.premium p{color:#b8ab8c;font-style:italic;line-height:1.6}
+.contact{margin-top:54px;border:1px solid rgba(217,164,65,.4);border-radius:22px;padding:38px 22px;text-align:center;background:linear-gradient(180deg,rgba(217,164,65,.09),rgba(255,255,255,.025));box-shadow:0 18px 45px rgba(0,0,0,.28)}
+.contact h2{margin:0 0 8px}.contact p{color:#cfc4a8;font-style:italic;line-height:1.65;max-width:620px;margin:0 auto}
+.contact-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:24px}
+.contact-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:13px 22px;border-radius:999px;text-decoration:none;font-size:16px;line-height:1.25;transition:.25s;overflow-wrap:anywhere}
+.contact-btn.primary{border:1px solid #d9a441;background:linear-gradient(180deg,#e8c476,#c9962e);color:#241703;box-shadow:0 10px 26px rgba(201,150,46,.24)}
+.contact-btn.secondary{border:1px solid rgba(232,196,118,.65);background:rgba(255,255,255,.045);color:#f5eedd}
+.contact-btn:hover{transform:translateY(-2px);border-color:#e8c476;box-shadow:0 14px 32px rgba(0,0,0,.35)}
+.contact-btn:focus-visible{outline:3px solid rgba(232,196,118,.75);outline-offset:3px}
+.contact-btn:active{transform:scale(.98)}
+@media(max-width:560px){.contact{padding:32px 16px}.contact-actions{flex-direction:column}.contact-btn{width:100%;font-size:15px}}
 footer{text-align:center;color:#8f8266;font-style:italic;margin-top:48px;font-size:14px;line-height:1.7}
 #toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,80px);background:#f5eedd;color:#241703;padding:13px 22px;border-radius:999px;font-size:15px;transition:.3s;box-shadow:0 12px 30px rgba(0,0,0,.5);z-index:9;max-width:92vw;text-align:center}
 #toast.show{transform:translate(-50%,0)}
@@ -42,6 +52,14 @@ footer{text-align:center;color:#8f8266;font-style:italic;margin-top:48px;font-si
 <div class="grid" id="grid"></div>
 <section class="premium"><div class="lock">🔒</div><h2>Premium Collection</h2>
 <p>9 exclusive designs are locked for now.<br>Coming soon — stay tuned. ✨</p></section>
+<section class="contact" aria-labelledby="contact-heading">
+<h2 id="contact-heading">Ready for your greeting?</h2>
+<p>DM me your name + the card code on Instagram <strong>@orbit.archives</strong>. If the chat doesn't open, tap the button below to visit my Instagram account — or send me an email instead.</p>
+<div class="contact-actions">
+<a class="contact-btn primary" href="https://www.instagram.com/orbit.archives/" target="_blank" rel="noopener noreferrer" aria-label="DM Srijon Ghosh on Instagram at orbit.archives">✦ DM on Instagram · @orbit.archives</a>
+<a class="contact-btn secondary" href="mailto:orbitxarchives@gmail.com?subject=Wishes%20Orbit%20greeting%20request" aria-label="Email orbitxarchives@gmail.com">✉ orbitxarchives@gmail.com</a>
+</div>
+</section>
 <footer>Made with love by Srijon Ghosh · An Orbit Archives Creation.</footer>
 </div>
 <div id="lb" onclick="this.classList.remove('open')"><img id="lbimg" alt="Greeting card preview"></div>
